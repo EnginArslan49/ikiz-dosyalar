@@ -1,4 +1,4 @@
-# İkiz Dosyalar — Kullanım Kılavuzu
+# İkiz Dosyalar - Kullanım Kılavuzu
 
 [Proje sayfasını aç](https://github.com/EnginArslan49/ikiz-dosyalar)
 

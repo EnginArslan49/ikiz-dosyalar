@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <rect width="800" height="200" rx="20" fill="#0f172a"/>
+  <rect x="60" y="40" width="80" height="100" rx="14" fill="#6366f1">
+    <animate attributeName="x" values="60;80;60" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="120" y="60" width="80" height="100" rx="14" fill="#14b8a6">
+    <animate attributeName="x" values="120;100;120" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="250" y="105" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="48" font-weight="700">İkiz Dosyalar</text>
+  <text x="252" y="140" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="18">Güvenli klasör karşılaştırma · Safe folder comparison</text>
+</svg>

@@ -1,0 +1,3 @@
+# Uygulamanın arayüzü, arka plan iş parçacıkları (QThread) ve SVG desteği.
+# Tam PySide6 yerine Essentials paketi kurulum boyutunu küçük tutar.
+PySide6-Essentials>=6.8,<7

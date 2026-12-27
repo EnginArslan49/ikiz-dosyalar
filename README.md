@@ -30,7 +30,9 @@ Ayrıntılı anlatım: [KULLANIM.md](KULLANIM.md)
 ![Sonuçlar](assets/images/results.png)
 
 ### Edinme ve çalıştırma
-Hazır sürümler yayımlandığında [Releases](https://github.com/EnginArslan49/ikiz-dosyalar/releases) sayfasında bulunur.
+**[⬇ Windows için İkiz Dosyalar'ı indirin](https://github.com/EnginArslan49/ikiz-dosyalar/releases/tag/ikiz-dosyalar)**
+
+Açılan sayfada **Assets** bölümünden `IkizDosyalar.exe` dosyasını indirip çift tıklayın. Kurulum gerekmez.
 
 Kaynak koddan çalıştırmak için [proje sayfasını açın](https://github.com/EnginArslan49/ikiz-dosyalar), **Code → Download ZIP** ile indirip çıkarın. Ardından klasörde şu komutları çalıştırın (Python 3.10+):
 
@@ -98,6 +100,8 @@ ikiz-dosyalar/
 ## English
 
 İkiz Dosyalar is an offline desktop app that compares two folders or two files. **Compared files are only read, never modified.** It offers SHA-256 or quick comparison, percentage progress with pause and cancel, size mismatch warnings, a TXT tree report, four languages and dark/light themes.
+
+**[Download for Windows](https://github.com/EnginArslan49/ikiz-dosyalar/releases/tag/ikiz-dosyalar)**
 
 **Run:** `pip install -r requirements.txt`, then `python main.py` (Python 3.10+).
 

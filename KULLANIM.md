@@ -3,7 +3,7 @@
 [Proje sayfasını aç](https://github.com/EnginArslan49/ikiz-dosyalar)
 
 ## 1. Uygulamayı açma
-- **EXE ile:** `IkizDosyalar.exe` dosyasına çift tıklayın. Kurulum gerekmez.
+- **EXE ile:** [İndirme sayfasını açın](https://github.com/EnginArslan49/ikiz-dosyalar/releases/tag/ikiz-dosyalar), `IkizDosyalar.exe` dosyasını indirip çift tıklayın. Kurulum gerekmez.
 - **Kaynak koddan:** Python 3.10+ kurun, `pip install -r requirements.txt` ve ardından `python main.py`.
 
 Uygulama ilk açılışta Türkçe ve koyu temadadır. **Ayarlar** bölümünden dili (Türkçe, English, Français, Español) ve temayı (Koyu, Açık) değiştirebilirsiniz; seçiminiz hatırlanır.
